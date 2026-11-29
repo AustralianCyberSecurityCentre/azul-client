@@ -467,10 +467,10 @@ wheels = [
 
 [[package]]
 name = "malpz"
-version = "14.0.8"
+version = "14.0.10"
 source = { registry = "https://devpi.acsc.internal/azul/stable/" }
 wheels = [
-    { url = "https://devpi.acsc.internal/azul/stable/+f/be1/f83fc51888fc6/malpz-14.0.8-py3-none-any.whl", hash = "sha256:be1f83fc51888fc6ac562f525fc3ebc15f4040d79463d141ff34ee2175592ebd" },
+    { url = "https://devpi.acsc.internal/azul/stable/+f/827/b2190bfa5307b/malpz-14.0.10-py3-none-any.whl", hash = "sha256:827b2190bfa5307b0a7ee8369f4172530d56197a4d5cdf6be734b623a245d2a8" },
 ]
 
 [[package]]
